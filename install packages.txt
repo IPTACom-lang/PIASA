@@ -1,0 +1,13 @@
+npm install react-router-dom axios framer-motion
+
+npm install express mongoose cors dotenv bcryptjs jsonwebtoken multer nodemailer
+
+npm install stripe
+
+npm install @paypal/react-paypal-js
+
+npm install react-icons
+
+npm install react-toastify
+
+npm install react-hook-form
